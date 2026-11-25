@@ -1,8 +1,8 @@
 name: Run Daily DMS Report
 on:
   schedule:
-    # 06:05 เวลาไทย = 23:05 UTC (ของวันก่อนหน้า)
-    - cron: '5 23 * * *'
+    # 06:17 เวลาไทย = 23:17 UTC (ของวันก่อนหน้า)
+    - cron: '17 23 * * *'
   workflow_dispatch:
 
 jobs:
