@@ -39,10 +39,10 @@ jobs:
       if: ${{ !inputs.check_only }}
       shell: bash
       env:
-        LIVE_ENABLED: ${{ vars.DTC5_NIGHT_LIVE_ENABLED }}
+        LIVE_ENABLED: ${{ vars.DMS_DTC_NIGHT_LIVE_ENABLED }}
       run: |
         if [[ "$LIVE_ENABLED" != true ]]; then
-          echo '::error::Verify DTCREPORTDMS18TO06_Fixed.js consumes the pinned window before setting DTC5_NIGHT_LIVE_ENABLED=true.'
+          echo '::error::Verify DTCREPORTDMS18TO06_Fixed.js consumes the pinned window before setting DMS_DTC_NIGHT_LIVE_ENABLED=true.'
           exit 1
         fi
     - name: Checkout code
