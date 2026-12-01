@@ -1,4 +1,4 @@
-name: Run Daily DMS Report (DTC5 Night Shift)
+name: Run Daily DMS Report (DMS DTC Night Shift)
 'on':
   workflow_dispatch:
     inputs:
