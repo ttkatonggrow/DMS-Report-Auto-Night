@@ -1,4 +1,4 @@
-name: Trigger DTC5 Night Report (06:47 ICT)
+name: Trigger DMS DTC Night Report (06:47 ICT)
 'on':
   schedule:
   - cron: 47 23 * * *
